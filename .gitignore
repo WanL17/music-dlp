@@ -1,0 +1,5 @@
+.env
+music-dlp
+*.mp3
+*.mp4
+*.csv
