@@ -48,5 +48,6 @@ func GetPlaylistSongs() []SongInfos {
 		songs = append(songs, song)
 		index++
 	}
+	fmt.Println("All songs names and artists have been retrieved.")
 	return songs
 }

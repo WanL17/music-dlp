@@ -1,7 +1,9 @@
 package config
 
 import (
+	"fmt"
 	"os"
+
 	"github.com/joho/godotenv"
 )
 
@@ -15,5 +17,6 @@ func GetEnvVariables(config *EnvConfig) error {
 		return err
 	}
 	config.ApiKey = os.Getenv("GOOGLE_API_KEY")
+	fmt.Println("Environment variables found.")
 	return nil
 }
