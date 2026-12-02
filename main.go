@@ -14,6 +14,9 @@ func main() {
 		log.Fatal(err)
 	}
 	var playlist []api.SongInfos = api.GetPlaylistSongs()
-	api.DownloadSong(&cfg, playlist[0])
-	fmt.Println("Song ", playlist[0].Name, " has been successfully downloaded.")
+	for i := 0; i < len(playlist); i++ {
+		api.DownloadSong(&cfg, playlist[i])
+		fmt.Println(playlist[i].Name, " by ", playlist[i].Artist, " has been successfully downloaded.")
+	}
+	fmt.Println("All songs has been successfully downloaded.")
 }
